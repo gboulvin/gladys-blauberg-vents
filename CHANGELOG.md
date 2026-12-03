@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-03
+
 ### Added
 
 - First version of the Blauberg / Vents integration, created from the Gladys JavaScript template.
@@ -22,4 +24,5 @@ the notes of the version's GitHub Release.
 
 - The template's demo devices, weather provider, demo scene entries and widget.
 
-[Unreleased]: https://github.com/gboulvin/gladys-blauberg-vents/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-blauberg-vents/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-blauberg-vents/releases/tag/v1.1.0
